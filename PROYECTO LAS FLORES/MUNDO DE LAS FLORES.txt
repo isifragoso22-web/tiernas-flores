@@ -1,0 +1,226 @@
+<html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>El mundo de las flores</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial;
+    background: linear-gradient(135deg,#ffe4ec,#f3e5f5,#e1f5fe);
+}
+
+header{
+    background:#f8bbd0;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#fce4ec;
+    text-align:center;
+    padding:10px;
+}
+nav a{
+    margin:10px;
+    text-decoration:none;
+    color:#6a1b9a;
+    font-weight:bold;
+}
+
+section{
+    background:white;
+    margin:20px;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 0 10px pink;
+}
+
+img{
+    width:220px;
+    margin:10px;
+    border-radius:10px;
+}
+
+video{
+    width:300px;
+    border-radius:10px;
+}
+
+/* TABLAS BONITAS */
+table{
+    width:80%;
+    margin:auto;
+    border-collapse:collapse;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+th{
+    background:#f48fb1;
+    color:white;
+}
+
+tr:nth-child(even){
+    background:#fce4ec;
+}
+
+tr:nth-child(odd){
+    background:#f3e5f5;
+}
+
+td,th{
+    padding:10px;
+    text-align:center;
+}
+
+/* BOTONES */
+button{
+    background:#ce93d8;
+    color:white;
+    border:none;
+    padding:10px;
+    border-radius:10px;
+    cursor:pointer;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>🌸 EL MUNDO DE LAS FLORES 🌸</h1>
+<p>Descubre la belleza de la naturaleza</p>
+</header>
+
+<nav>
+<a href="#intro">Introducción</a>
+<a href="#rosas">Rosas</a>
+<a href="#tulipanes">Tulipanes</a>
+<a href="#girasoles">Girasoles</a>
+<a href="#orquideas">Orquídeas</a>
+</nav>
+
+<!-- INTRODUCCIÓN -->
+<section id="intro">
+<h2>🌼 Introducción</h2>
+<p>
+Las flores son una parte fundamental de la naturaleza debido a su belleza, colores y significado.
+Existen muchas variedades como las rosas, tulipanes, girasoles y orquídeas, cada una con características únicas.
+Además de decorar espacios, las flores ayudan al medio ambiente y permiten expresar emociones.
+</p>
+</section>
+
+<!-- LISTAS -->
+<section>
+<h2>🌸 Tipos de flores</h2>
+<ul>
+<li>Rosas</li>
+<li>Tulipanes</li>
+<li>Girasoles</li>
+<li>Orquídeas</li>
+</ul>
+</section>
+
+<section>
+<h2>💐 Importancia</h2>
+<ol>
+<li>Decoración</li>
+<li>Expresión de sentimientos</li>
+<li>Beneficio ambiental</li>
+<li>Uso ornamental</li>
+</ol>
+</section>
+
+<!-- ROSAS -->
+<section id="rosas">
+<h2>🌹 Rosas</h2>
+<img src="https://www.shutterstock.com/image-photo/two-peachcolored-roses-full-bloom-600nw-2595539299.jpg">
+<p>Las rosas simbolizan el amor y la belleza.</p>
+<a href="https://www.freepik.es/fotos-vectores-gratis/roz" target="_blank">Más información</a>
+</section>
+
+<!-- TULIPANES -->
+<section id="tulipanes">
+<h2>🌷 Tulipanes</h2>
+<img src="https://t4.ftcdn.net/jpg/12/01/84/25/360_F_1201842544_ljeTGbXGPAvEHtGRAoHGjvmu6W2J30zj.jpg">
+<img src="https://st.depositphotos.com/1038919/2186/i/450/depositphotos_21867059-stock-photo-tulips-in-garden.jpg">
+<p>Los tulipanes son flores elegantes y coloridas.</p>
+<a href="https://unsplash.com/es/s/fotos/tulipanes-rosas" target="_blank">Más información</a>
+</section>
+
+<!-- VIDEO TULIPANES -->
+<section>
+<h2>🎥 Cómo cuidar los tulipanes</h2>
+<video controls autoplay loop muted>
+<source src="tulipanes.mp4" type="video/mp4">
+</video>
+</section>
+
+<!-- GIRASOLES -->
+<section id="girasoles">
+<h2>🌼 Girasoles</h2>
+<img src="https://thypix.com/wp-content/uploads/2021/04/sunflower-64-700x456.jpg">
+<img src="https://i.pinimg.com/originals/79/c9/e9/79c9e98a04180ba6b50e7e3e50566a1d.jpg">
+<p>Los girasoles siguen la luz del sol.</p>
+<a href="https://zinniaflors.com/blog/flores/girasoles" target="_blank">Más información</a>
+</section>
+
+<!-- VIDEO GIRASOLES -->
+<section>
+<h2>🎥 Girasoles lindos</h2>
+<video controls autoplay loop muted>
+<source src="girasoles.mp4" type="video/mp4">
+</video>
+</section>
+
+<!-- ORQUIDEAS -->
+<section id="orquideas">
+<h2>🌸 Orquídeas</h2>
+<img src="https://t3.ftcdn.net/jpg/17/26/05/28/360_F_1726052806_J9GSohhBRltucXbIjIOTKSWQ6gYKrIzD.jpg">
+<img src="https://i.pinimg.com/originals/0c/0d/88/0c0d883b94ce7fe456a5e2b980ec24c7.jpg">
+<p>Las orquídeas son flores exóticas.</p>
+<a href="https://verdecora.es/blog/tipos-orquideas-phalaenopsis" target="_blank">Más información</a>
+</section>
+
+<!-- TABLAS -->
+<section>
+<h2>📊 Tabla comparativa</h2>
+<table>
+<tr><th>Flor</th><th>Color</th></tr>
+<tr><td>Rosa</td><td>Rojo</td></tr>
+<tr><td>Tulipán</td><td>Rosa</td></tr>
+<tr><td>Girasol</td><td>Amarillo</td></tr>
+<tr><td>Orquídea</td><td>Morado</td></tr>
+</table>
+</section>
+
+<section>
+<h2>📊 Usos</h2>
+<table>
+<tr><th>Flor</th><th>Uso</th></tr>
+<tr><td>Rosa</td><td>Regalos</td></tr>
+<tr><td>Tulipán</td><td>Decoración</td></tr>
+<tr><td>Girasol</td><td>Alimento</td></tr>
+<tr><td>Orquídea</td><td>Ornamental</td></tr>
+</table>
+</section>
+
+<!-- AUDIO -->
+<section>
+<h2>🎵 Música de fondo</h2>
+<audio controls autoplay loop>
+<source src="audio.mp3" type="audio/mpeg">
+</audio>
+</section>
+
+<!-- BOTONES -->
+<section>
+<button onclick="window.scrollTo(0,0)">⬆️ Subir</button>
+<button onclick="alert('Gracias por visitar 🌸')">Mensaje</button>
+</section>
+
+</body>
+</html>
